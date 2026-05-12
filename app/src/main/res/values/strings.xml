@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AudioScheduler</string>
+    <string name="select_audio">Select Audio</string>
+    <string name="schedule_audio">Schedule Audio</string>
+    <string name="audio_selected">Audio selected</string>
+    <string name="select_audio_first">Select audio first</string>
+    <string name="scheduled_successfully">Scheduled successfully</string>
+    <string name="daily_audio_scheduler">Daily Audio Scheduler</string>
+    <string name="activate_daily_schedule">Activate Daily Schedule</string>
+</resources>
